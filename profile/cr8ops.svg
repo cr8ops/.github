@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">cr8ops</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="52%">
+      <stop stop-color="#214b72"/><stop offset="1" stop-color="#101e36"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="0" fill="url(#glow)"/>
+  <g transform="translate(256 256) scale(2.2)" fill="none" stroke="#93dcff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0C-24-24-33-36-51-36A36 36 0 1 0-51 36C-18 36 18-36 51-36A36 36 0 1 1 51 36C33 36 24 24 0 0Z"/>
+    <path d="M-91-49V-66H-66M66-66H91V-49M-91 49V66H-66M66 66H91V49"/>
+    <path d="M36 0L47 11L67-11" stroke="#ffe199"/>
+  </g>
+</svg>
