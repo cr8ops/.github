@@ -10,4 +10,4 @@ Take a command that promises to preview a change. **Does the preview match what 
 
 ---
 
-[Materith](https://github.com/materith) studies where hardware limits a workload. [Ordinith](https://github.com/ordinith) studies how operating systems schedule and isolate it.
+**Our projects** · [cr8ops](https://github.com/cr8ops) · [Apeiron Garden](https://github.com/apeiron-garden) · [Chrysopoet](https://github.com/chrysopoet) · [Materith](https://github.com/materith) · [Ordinith](https://github.com/ordinith)
