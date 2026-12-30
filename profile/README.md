@@ -1,12 +1,16 @@
 ![cr8ops — From a change to a checked result.](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banner.svg)
 
-## How do we know a software change works?
+## Rust tools for traceable software delivery
 
-A test passes on a laptop. A teammate runs it from a clean checkout and it fails. What did the first run depend on?
+Lean tools and workflows for people and coding agents to plan, verify, store, evaluate, and coordinate software changes inside a project and across projects.
 
-At cr8ops, we build tools that help people and coding agents trace a change from the decision behind it to the checks that show it works.
+- **cr8kit** — Shared principles, lean skills, canonical policy, and structural lint rules.
+- **cr8work** — Project graph, living ADRs, cross-project contracts, signed verification proofs, plans, and sessions.
+- **cr8store** — Verified shared assets, disposable scratch, failure memory capsules, and build-target cleanup.
+- **cr8check** — Isolated container checks, benchmarks, worktree replay, and parallel patch tournaments.
+- **cr8talk** — Cross-project messaging, discovery, unified query, and change-gated organization patrol.
 
-Take a command that promises to preview a change. **Does the preview match what happens when you run it?** And if the command refuses to proceed, can we show that it left every file untouched?
+Mutating commands preview before applying, enforce capability trust tiers, and tie every change to reproducible checks.
 
 ---
 
