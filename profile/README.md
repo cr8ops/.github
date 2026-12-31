@@ -1,4 +1,4 @@
-![cr8ops — From a change to a checked result.](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banner.svg)
+![cr8ops — Shared paths for people and agents.](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banner.png)
 
 ## Rust tools for traceable software delivery
 
