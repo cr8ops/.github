@@ -4,6 +4,10 @@
 
 Lean tools and workflows for people and coding agents to plan, verify, store, evaluate, and coordinate software changes inside a project and across projects.
 
+Mutating commands preview before applying, enforce capability trust tiers, and tie every change to reproducible checks.
+
+---
+
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8kit.png"><img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8kit.png" width="56" height="56" alt=""><br><strong>cr8kit</strong></a><br>Share engineering principles and lint rules across projects.</td>
@@ -17,9 +21,5 @@ Lean tools and workflows for people and coding agents to plan, verify, store, ev
 <td colspan="2" valign="top"><a href="https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8talk.png"><img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8talk.png" width="56" height="56" alt=""><br><strong>cr8talk</strong></a><br>Exchange findings and coordinate work across projects.</td>
 </tr>
 </table>
-
-Mutating commands preview before applying, enforce capability trust tiers, and tie every change to reproducible checks.
-
----
 
 **Our projects** · [cr8ops](https://github.com/cr8ops) · [Apeiron Garden](https://github.com/apeiron-garden) · [Chrysopoet](https://github.com/chrysopoet) · [Materith](https://github.com/materith) · [Ordinith](https://github.com/ordinith)
