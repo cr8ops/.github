@@ -18,8 +18,8 @@ Start with shared rules, record decisions and test each change.
 | Product | CLI / Kit | What it does |
 |---|---|---|
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8kit.png" width="56" height="56" alt=""><br>**cr8kit**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8kit.png) | Shared kit | Share engineering principles and lint rules across projects. |
-| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8work.png" width="56" height="56" alt=""><br>**cr8work**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8work.png) | `cr8work` | Plan work, record decisions and verify changes. |
-| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8check.png" width="56" height="56" alt=""><br>**cr8check**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8check.png) | `cr8check` | Test changes in isolation and compare competing patches. |
+| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8map.png" width="56" height="56" alt=""><br>**cr8map**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8map.png) | `cr8map` | Plan work, record decisions and verify changes. |
+| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8lab.png" width="56" height="56" alt=""><br>**cr8lab**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8lab.png) | `cr8lab` | Test changes in isolation and compare competing patches. |
 
 ### Stage 2 · Coordinate projects
 
@@ -29,6 +29,7 @@ Keep the records from each run and share findings across projects.
 |---|---|---|
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8store.png" width="56" height="56" alt=""><br>**cr8store**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8store.png) | `cr8store` | Keep shared assets, scratch spaces and records of past runs. |
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8talk.png" width="56" height="56" alt=""><br>**cr8talk**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8talk.png) | `cr8talk` | Exchange findings and coordinate work across projects. |
+| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8loop.png" width="56" height="56" alt=""><br>**cr8loop**](https://raw.githubusercontent.com/cr8ops/.github/main/profile/banners/cr8loop.png) | `cr8loop` | Manage sessions, coordinate runs and ship changes. |
 
 </details>
 
