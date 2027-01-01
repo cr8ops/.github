@@ -30,6 +30,7 @@ Carry messages, findings and delta signals between projects, then drive structur
 |---|---|---|
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8talk.png" width="56" height="56" alt=""><br>**cr8talk**](https://github.com/cr8ops/cr8talk) | `cr8talk` | Exchange messages (with internal ack consumption), query findings, traps and curiosity hypotheses, inspect organization pulse and run change-driven delta patrols. |
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8loop.png" width="56" height="56" alt=""><br>**cr8loop**](https://github.com/cr8ops/cr8loop) | `cr8loop` | Drive agent and delivery lifecycles with context boot, sessions, structured `once`/`auto` loop iterations (`plan` → `inbox` → `discover` with pre-implementation `cr8lab evolve` selection), focused actions (`housekeeping`, `decide`, `cleanup`, `inbox`, `health`, `discover`), fleet audit, kit convergence and multi-repo shipping. |
+| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8gate.png" width="56" height="56" alt=""><br>**cr8gate**](https://github.com/cr8ops/cr8gate) | `cr8gate` | Run shadow trials across projects, verify bundles, and use the evidence to promote or retire candidate features. |
 
 </details>
 
