@@ -17,7 +17,7 @@ Start with shared standards, maintain living decisions and proofs, store verifie
 
 | Product | CLI / Kit | What it does |
 |---|---|---|
-| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8kit.png" width="56" height="56" alt=""><br>**cr8kit**](https://github.com/cr8ops/cr8kit) | Shared kit | Share technology-neutral principles, single-source agent skills, canonical policy and structural lint rules across projects. |
+| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8kit.png" width="56" height="56" alt=""><br>**cr8kit**](https://github.com/cr8ops/cr8kit) | Shared kit | Share technology-neutral principles, 8 single-source agent skills (incl. `housekeeping` and `simplify`), canonical `policy.rs` and `ast-grep` rules across projects. |
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8map.png" width="56" height="56" alt=""><br>**cr8map**](https://github.com/cr8ops/cr8map) | `cr8map` | Maintain living ADRs, executable cross-project contracts, state maps, plans, symbol-aware impact analysis and signed verification proofs. |
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8store.png" width="56" height="56" alt=""><br>**cr8store**](https://github.com/cr8ops/cr8store) | `cr8store` | Store verified shared assets, disposable scratch spaces, failure-indexed run capsules and session-aware build-target cleanup. |
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8lab.png" width="56" height="56" alt=""><br>**cr8lab**](https://github.com/cr8ops/cr8lab) | `cr8lab` | Run isolated container checks, git-worktree evaluations, empirical benchmarks and evolutionary patch search. |
