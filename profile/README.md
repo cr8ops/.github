@@ -2,7 +2,7 @@
 
 ## Rust tools for traceable software delivery
 
-cr8ops gives developers and coding agents six Rust command-line tools and one shared kit. Start with a plan, test a change in isolation and keep the evidence behind the release decision.
+cr8ops gives developers and coding agents seven Rust command-line tools and one shared kit. Start with a plan, test a change in isolation and keep the evidence behind the release decision.
 
 Mutating commands preview before applying, enforce capability trust tiers, and tie every change to reproducible checks.
 
@@ -29,7 +29,8 @@ Carry messages and signals across projects, drive agent and release lifecycles, 
 | Product | What you can do |
 |---|---|
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8talk.png" width="56" height="56" alt=""><br>**cr8talk**](https://github.com/cr8ops/cr8talk) | Exchange cross-project messages with internal ack consumption, query findings, failure traps and curiosity hypotheses, inspect organization pulse, and run change-driven delta patrols. |
-| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8loop.png" width="56" height="56" alt=""><br>**cr8loop**](https://github.com/cr8ops/cr8loop) | Claim work, coordinate sessions, run structured `once`/`auto` iterations and focused actions, audit runs, converge kit assets, and ship changes across repositories in dependency order. |
+| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8loop.png" width="56" height="56" alt=""><br>**cr8loop**](https://github.com/cr8ops/cr8loop) | Claim work, coordinate sessions and resource locks, run structured `once`/`auto` iterations and focused actions with host pacing, audit runs, and close handoffs. |
+| [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8ship.png" width="56" height="56" alt=""><br>**cr8ship**](https://github.com/cr8ops/cr8ship) | Propagate lock-verified principles, skills and shared code from `cr8kit`, converge org-wide drift, and ship changes across repositories in dependency order. |
 | [<img src="https://raw.githubusercontent.com/cr8ops/.github/main/profile/avatars/cr8gate.png" width="56" height="56" alt=""><br>**cr8gate**](https://github.com/cr8ops/cr8gate) | Run candidate features behind minimal seams alongside live decisions, verify pinned wire bundles, and promote (`shadow` → `advisory` → `active`) or retire trials from statistical evidence. |
 
 </details>
